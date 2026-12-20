@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+data/raw/*
+data/processed/*
+data/feature_engineered/*
+
+# Model artifacts
+models/*
+artifacts/*
+
+# Logs
+logs/*
+*.log
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Environment
+.env
+.DS_Store
+
+# Temporary files
+*.tmp
